@@ -16,4 +16,13 @@ It is important to meet the following prerequisites:
 * You need to have a MySQL server running (somewhere). 
 
 ### Configuring MySQL
+The first step is to configure MySQL. We need to create a Database and give a new User full privileges to this database. 
 
+Note: The password used in the commands below, are not te most Secure. Please change them to a more secure password. 
+
+Run the following commands:
+
+`mysql -u root -p
+# Log in with the root password
+# Now run the 
+`
