@@ -195,3 +195,14 @@ Please create a backup of the edited file (in case it get's overwritten by Git)
 ```
 cp application.yml application.yml.backup
 ```
+
+### Build the JAR file with maven
+Now the configuration is correct, we can build a Jar file. 
+
+```
+# return to the root of the cryptoManager repo
+# for example:
+cd ~/java/cryptoManager/
+# now run maven install
+mvn install
+```
