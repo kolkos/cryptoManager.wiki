@@ -69,3 +69,49 @@ keytool -genkey \
 -validity 3650 \
 -keystore keystore.jks
 ```
+
+The answer the following questions:
+
+```
+Enter keystore password:
+# Think of a password and remember it.
+
+Re-enter new password: 
+# Enter the same password
+
+What is your first and last name?
+  [Unknown]:  
+# Fill in your name, or just hit Enter
+
+What is the name of your organizational unit?
+  [Unknown]: 
+# Think of a name, or just hit Enter
+
+What is the name of your organization?
+  [Unknown]:
+# Think of a name, or just hit Enter
+
+What is the name of your City or Locality?
+  [Unknown]:
+# Fill in your city, or just hit Enter
+
+What is the name of your State or Province?
+  [Unknown]: 
+# Fill in your State or just hit Enter
+
+What is the two-letter country code for this unit?
+  [Unknown]: 
+# Enter your country code, or just hit enter
+
+Is CN=abc, OU=abc, O=abc, L=abc, ST=abc, C=NL correct?
+  [no]:  
+# type: yes and hit enter
+
+Enter key password for <tomcat-localhost>
+	(RETURN if same as keystore password):  
+# Just hit Enter
+```
+
+Now we have succesfully created a self signed certificate. Next step is to edit the configuration.
+
+
