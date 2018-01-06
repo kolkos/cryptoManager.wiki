@@ -126,14 +126,15 @@ nano application.yml
 
 There a few setting we need to change:
 
+```
 # =========================
 # = spring configuration
 # =========================
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/cryptoManager
-    username: cryptoManager
-    password: cryptoManager
+    url: jdbc:mysql://localhost:3306/cryptoManager                     <- Change the host if necessary
+    username: cryptoManager                                            <- Change the database user if necessary
+    password: cryptoManager                                            <- Fill in the database password
     testWhileIdle: true
     validationQuery: SELECT 1
   jpa:
@@ -155,9 +156,9 @@ spring:
 # ===============================
   mail:
     default-encoding: UTF-8
-    host: yourhost.smtp.server
-    username: username@yourhost.com
-    password: secret
+    host: yourhost.smtp.server                                      <- change the hostname of your smtp server
+    username: username@yourhost.com                                 <- change the username for smtp user
+    password: secret                                                <- change the password for smtp user
     port: 587
     properties:
       mail:
@@ -175,17 +176,16 @@ server:
   ssl:
     enabled: true
     key-alias: tomcat-localhost
-    key-password: changeme
+    key-password: changeme                                         <- change to your keystore password
     key-store: classpath:keystore.jks
     key-store-provider: SUN
     key-store-type: JKS
-    key-store-password: changeme
+    key-store-password: changeme                                   <- change to your keystore password
 # =========================
 # = Custom settings
 # =========================
 custom:
   mail:
     send:
-      from: noreply@yourhost.com 
-
-
+      from: noreply@yourhost.com                                   <- change to the smtp username/email
+```
