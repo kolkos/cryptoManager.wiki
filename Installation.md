@@ -54,4 +54,18 @@ Now clone the repository into that directory.
 git clone https://github.com/kolkos/cryptoManager.git
 ```
 
-### Edit the configuration
+### Create a keystore
+cryptoManager uses https. This requires a certificate. In this paragraph we will create a self signed certificate to use. 
+
+Now you have to create a keystore (for https to work) source: https://memorynotfound.com/spring-boot-configure-tomcat-ssl-https/
+
+```
+cd cryptoManager
+cd src/main/resources
+keytool -genkey \
+-alias tomcat-localhost \
+-keyalg RSA \
+-keysize 2048 \
+-validity 3650 \
+-keystore keystore.jks
+```
