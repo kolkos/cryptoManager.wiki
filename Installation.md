@@ -22,7 +22,13 @@ Note: The password used in the commands below, are not te most Secure. Please ch
 
 Run the following commands:
 
-```mysql -u root -p
+```
+mysql -u root -p
 # Log in with the root password
-# Now run the 
+# Now run the following MySQL commands/queries:
+# Create the cryptoManager Database
+CREATE DATABASE cryptoManager;
+# Create a user and grant full access to the cryptoManager database
+GRANT ALL PRIVILEGES ON cryptoManager.* To 'cryptoManager'@'%' IDENTIFIED BY 'cryptoManager';
+FLUSH PRIVILEGES;
 ```
