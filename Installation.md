@@ -120,7 +120,8 @@ Now that we have created a database and a keystore, we need to change the config
 ```
 # again go to the resources directory
 cd src/main/resources
-# open the YAML file
+# create a copy of the template config file to edit
+cp template.application.yml application.yml
 nano application.yml
 ```
 
@@ -132,9 +133,11 @@ There a few setting we need to change:
 # =========================
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/cryptoManager                     <- Change the host if necessary
-    username: cryptoManager                                            <- Change the database user if necessary
-    password: cryptoManager                                            <- Fill in the database password
+    url: jdbc:mysql://localhost:3306/cryptoManager                     <- change the hostname if necessary 
+#    url: jdbc:mysql://mysql:3306/cryptoManager
+#    url: jdbc:mariadb://localhost:3306/cryptoManager                  <- uncomment this if you use mariadb, comment the first url line in that case
+    username: cryptoManager
+    password: cryptoManager                                            <- change the password
     testWhileIdle: true
     validationQuery: SELECT 1
   jpa:
@@ -156,9 +159,9 @@ spring:
 # ===============================
   mail:
     default-encoding: UTF-8
-    host: yourhost.smtp.server                                      <- change the hostname of your smtp server
-    username: username@yourhost.com                                 <- change the username for smtp user
-    password: secret                                                <- change the password for smtp user
+    host: smtp.yourhost.com                              <- change to your smtp server
+    username: noreply@yourhost.com                       <- change to your smtp user
+    password: secret                                     <- change to your smtp password
     port: 587
     properties:
       mail:
@@ -176,25 +179,21 @@ server:
   ssl:
     enabled: true
     key-alias: tomcat-localhost
-    key-password: changeme                                         <- change to your keystore password
+    key-password: secret                                <- change to your keystore password
     key-store: classpath:keystore.jks
     key-store-provider: SUN
     key-store-type: JKS
-    key-store-password: changeme                                   <- change to your keystore password
+    key-store-password: secret                          <- change to your keystore password
 # =========================
 # = Custom settings
 # =========================
 custom:
   mail:
     send:
-      from: noreply@yourhost.com                                   <- change to the smtp username/email
+      from: noreply@yourhost.com                        <- change to your smtp user/mail address
 ```
 
-Please create a backup of the edited file (in case it get's overwritten by Git)
 
-```
-cp application.yml application.yml.backup
-```
 
 ### Build the JAR file with maven
 Now the configuration is correct, we can build a Jar file. 
