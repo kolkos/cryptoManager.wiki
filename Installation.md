@@ -46,5 +46,10 @@ Note: I prefer to do this in the home directory. But any directory will do. If y
 cd ~
 mkdir java
 cd java
+```
 
+Now clone the repository into that directory.
+
+```
+git clone https://github.com/kolkos/cryptoManager.git
 ```
