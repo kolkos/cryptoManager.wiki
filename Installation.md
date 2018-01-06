@@ -189,3 +189,9 @@ custom:
     send:
       from: noreply@yourhost.com                                   <- change to the smtp username/email
 ```
+
+Please create a backup of the edited file (in case it get's overwritten by Git)
+
+```
+cp application.yml application.yml.backup
+```
