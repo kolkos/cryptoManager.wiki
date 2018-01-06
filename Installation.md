@@ -210,3 +210,39 @@ mvn install
 
 This will take a couple of minutes.
 
+### Create a startup script
+Starting a JAR file is relatively easy. But to make it more easy, we will create a shell script. 
+
+```
+# go to your home directory
+cd ~
+# create a new file
+nano start_cryptoManager.ksh
+```
+
+Now paste the following content:
+
+```
+#!/bin/sh
+
+# script variables
+OUTPUT_LOG=~/cryptoManager.output.log
+ERROR_LOG=~/cryptoManager.error.log
+
+JAR_FILE=~/java/cryptoManager/target/cryptoManager-0.1.jar
+
+# start cryptoManager
+java -jar $JAR_FILE > $OUTPUT_LOG 2> $ERROR_LOG &
+```
+
+Finally add execution privileges
+
+```
+chmod +x start_cryptoManager.ksh
+```
+
+Now you can start the script with:
+
+```
+./start_cryptoManager.ksh
+```
