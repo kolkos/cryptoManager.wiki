@@ -70,7 +70,7 @@ keytool -genkey \
 -keystore keystore.jks
 ```
 
-The answer the following questions:
+Then answer the following questions:
 
 ```
 Enter keystore password:
@@ -113,5 +113,15 @@ Enter key password for <tomcat-localhost>
 ```
 
 Now we have succesfully created a self signed certificate. Next step is to edit the configuration.
+
+### Change the configuration file
+Now that we have created a database and a keystore, we need to change the config file. 
+
+```
+# again go to the resources directory
+cd src/main/resources
+# open the YAML file
+nano application.yml
+```
 
 
