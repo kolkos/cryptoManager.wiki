@@ -15,6 +15,7 @@ It is important to meet the following prerequisites:
 * You need to have Java 8 installed (For example: https://linux-tips.com/t/how-to-install-java-8-on-debian-jessie/349)
 * You need to have a MySQL server running (somewhere) (For example: https://www.stewright.me/2014/06/tutorial-install-mysql-server-on-raspberry-pi/)
 * You need to have Maven installed (For example: https://www.mkyong.com/maven/how-to-install-maven-in-ubuntu/)
+* You need to have Git installed.
 
 ### Configuring MySQL
 The first step is to configure MySQL. We need to create a Database and give a new User full privileges to this database. 
@@ -35,4 +36,15 @@ FLUSH PRIVILEGES;
 ```
 
 ### Pull the latest version of cryptoManager from Github
-Now we can get the cryptoManager source from 
+Now we can get the cryptoManager source from Github. 
+
+Go to a directory where you want to install the cryptoManager. 
+
+Note: I prefer to do this in the home directory. But any directory will do. If you wish to use another directory, just skip or replace the commands below.
+
+```
+cd ~
+mkdir java
+cd java
+
+```
