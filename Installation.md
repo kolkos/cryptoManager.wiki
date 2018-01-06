@@ -22,7 +22,7 @@ Note: The password used in the commands below, are not te most Secure. Please ch
 
 Run the following commands:
 
-`mysql -u root -p
+```mysql -u root -p
 # Log in with the root password
 # Now run the 
-`
+```
