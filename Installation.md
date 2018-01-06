@@ -206,3 +206,6 @@ cd ~/java/cryptoManager/
 # now run maven install
 mvn install
 ```
+
+This will take a couple of minutes.
+
