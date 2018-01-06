@@ -5,5 +5,15 @@ There are a couple of ways to install the cryptoManager.
 * Maven Build JAR and MySQL
 * Use Docker
 
+Using Docker is the simplest method, the images will do most of the work for you.
+
 ## Maven Build JAR and MySQL
 The first method is to use maven to build a JAR file and use a MySQL server. 
+
+### Prerequisites 
+It is important to meet the following prerequisites:
+* You need to have Java 8 installed (For example: https://linux-tips.com/t/how-to-install-java-8-on-debian-jessie/349)
+* You need to have a MySQL server running (somewhere). 
+
+### Configuring MySQL
+
