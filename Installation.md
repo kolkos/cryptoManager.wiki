@@ -33,6 +33,8 @@ CREATE DATABASE cryptoManager;
 # Create a user and grant full access to the cryptoManager database
 GRANT ALL PRIVILEGES ON cryptoManager.* To 'cryptoManager'@'%' IDENTIFIED BY 'cryptoManager';
 FLUSH PRIVILEGES;
+# in case you use mariadb:
+ALTER DATABASE cryptoManager CHARACTER SET = 'utf8'  COLLATE = 'utf8_bin';
 ```
 
 ### Pull the latest version of cryptoManager from Github
