@@ -53,3 +53,5 @@ Now clone the repository into that directory.
 ```
 git clone https://github.com/kolkos/cryptoManager.git
 ```
+
+### Edit the configuration
