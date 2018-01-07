@@ -245,3 +245,9 @@ Now you can start the script with:
 ```
 ./start_cryptoManager.ksh
 ```
+
+You can tail the log file by running:
+
+```
+tail -f ~/cryptoManager.output.log
+```
