@@ -3,7 +3,7 @@ At this moment I didn't made a package yet. The installation is done by building
 
 There are a couple of ways to install the cryptoManager.
 * Maven Build JAR and MySQL [(jump)](https://github.com/kolkos/cryptoManager/wiki/Installation#maven-build-jar-and-mysql)
-* Use Docker
+* Use Docker [(jump)](https://github.com/kolkos/cryptoManager/wiki/Installation#use-docker)
 
 Using Docker is the simplest method, the images will do most of the work for you.
 
