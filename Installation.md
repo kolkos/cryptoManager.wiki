@@ -2,7 +2,7 @@
 At this moment I didn't made a package yet. The installation is done by building the jar file and then running it. 
 
 There are a couple of ways to install the cryptoManager.
-* Maven Build JAR and MySQL
+* Maven Build JAR and MySQL 
 * Use Docker
 
 Using Docker is the simplest method, the images will do most of the work for you.
