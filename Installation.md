@@ -193,9 +193,8 @@ custom:
   mail:
     send:
       from: noreply@yourhost.com                        <- change to your smtp user/mail address
+  currency: EUR
 ```
-
-
 
 ### Build the JAR file with maven
 Now the configuration is correct, we can build a Jar file. 
