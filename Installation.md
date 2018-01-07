@@ -2,7 +2,7 @@
 At this moment I didn't made a package yet. The installation is done by building the jar file and then running it. 
 
 There are a couple of ways to install the cryptoManager.
-* Maven Build JAR and MySQL 
+* Maven Build JAR and MySQL [(jump)](https://github.com/kolkos/cryptoManager/wiki/Installation#maven-build-jar-and-mysql)
 * Use Docker
 
 Using Docker is the simplest method, the images will do most of the work for you.
@@ -251,3 +251,5 @@ You can tail the log file by running:
 ```
 tail -f ~/cryptoManager.output.log
 ```
+
+## Use docker
